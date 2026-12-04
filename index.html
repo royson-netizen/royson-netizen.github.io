@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kiggo OS | WhatsApp Operating System for Enterprise, Agro & Climate Emergency</title>
-    <meta name="description" content="Kiggo: The WhatsApp Operating System for Kenya. 24/7 sales, automated Boda Boda dispatch, agricultural aggregation, and real-time El Niño climate disaster response.">
+    <title>Kigo OS | WhatsApp Operating System for Security, Commerce & Agro-Trade</title>
+    <meta name="description" content="Kigo OS by WangwanaTech: The WhatsApp Operating System for Kenya. Autonomous 24/7 retail sales, Kigo Linda solar perimeter security, Boda dispatch, and Agro-Soko aggregation.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
     <style>
@@ -15,8 +15,7 @@
             --gold-dark: #d97706;
             --wa-green: #25D366;
             --wa-dark: #075E54;
-            --sos-red: #ef4444;
-            --sky-blue: #38bdf8;
+            --alert-red: #ef4444;
         }
 
         body {
@@ -25,9 +24,9 @@
             color: #f8fafc;
             overflow-x: hidden;
             background-image: 
-                radial-gradient(circle at 15% 15%, rgba(251, 191, 36, 0.08), transparent 30%),
-                radial-gradient(circle at 85% 85%, rgba(37, 211, 102, 0.06), transparent 30%),
-                radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.04), transparent 40%);
+                radial-gradient(circle at 15% 15%, rgba(251, 191, 36, 0.08), transparent 35%),
+                radial-gradient(circle at 85% 85%, rgba(37, 211, 102, 0.07), transparent 35%),
+                radial-gradient(circle at 50% 40%, rgba(245, 158, 11, 0.04), transparent 45%);
         }
 
         h1, h2, h3, h4, .brand { font-family: 'Space Grotesk', sans-serif; }
@@ -56,34 +55,24 @@
 
         .glass-card {
             background: rgba(4, 51, 40, 0.65);
-            border: 1px solid rgba(251, 191, 36, 0.12);
+            border: 1px solid rgba(251, 191, 36, 0.14);
             backdrop-filter: blur(16px);
             transition: all 0.3s ease;
         }
         .glass-card:hover {
-            border-color: rgba(251, 191, 36, 0.35);
+            border-color: rgba(251, 191, 36, 0.4);
             transform: translateY(-3px);
         }
 
-        .glass-card-climate {
-            background: rgba(8, 47, 73, 0.45);
-            border: 1px solid rgba(56, 189, 248, 0.2);
+        .glass-card-linda {
+            background: rgba(20, 42, 34, 0.72);
+            border: 1px solid rgba(251, 191, 36, 0.28);
             backdrop-filter: blur(16px);
             transition: all 0.3s ease;
         }
-        .glass-card-climate:hover {
-            border-color: rgba(56, 189, 248, 0.45);
+        .glass-card-linda:hover {
+            border-color: rgba(251, 191, 36, 0.55);
             transform: translateY(-3px);
-        }
-
-        .chat-bubble-in {
-            background: rgba(255, 255, 255, 0.07);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .chat-bubble-out {
-            background: rgba(37, 211, 102, 0.15);
-            border: 1px solid rgba(37, 211, 102, 0.3);
         }
 
         .badge-gold {
@@ -98,16 +87,10 @@
             border: 1px solid rgba(37, 211, 102, 0.3);
         }
 
-        .badge-sos {
+        .badge-alert {
             background: rgba(239, 68, 68, 0.15);
             color: #f87171;
             border: 1px solid rgba(239, 68, 68, 0.35);
-        }
-
-        .badge-sky {
-            background: rgba(56, 189, 248, 0.12);
-            color: #38bdf8;
-            border: 1px solid rgba(56, 189, 248, 0.3);
         }
 
         .gradient-text-gold {
@@ -116,8 +99,8 @@
             -webkit-text-fill-color: transparent;
         }
 
-        .gradient-text-sky {
-            background: linear-gradient(135deg, #bae6fd, #38bdf8, #0284c7);
+        .gradient-text-emerald {
+            background: linear-gradient(135deg, #a7f3d0, #34d399, #10b981);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -130,27 +113,26 @@
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
             <a href="#" class="brand text-2xl font-bold tracking-tight flex items-center gap-2">
                 <span class="w-2.5 h-7 bg-yellow-400 rounded-full inline-block"></span>
-                <span>KIGGO<span class="text-yellow-400">.OS</span></span>
+                <span>KIGO<span class="text-yellow-400">.OS</span></span>
             </a>
             
             <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-300">
-                <a href="#climate-emergency" class="text-sky-400 hover:text-sky-300 transition flex items-center gap-1">
-                    <span class="w-2 h-2 rounded-full bg-sky-400 animate-ping"></span>
-                    El Niño Sentry ⛈️
+                <a href="#kigo-linda" class="text-yellow-400 hover:text-yellow-300 transition flex items-center gap-1.5 font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-yellow-400 animate-ping"></span>
+                    Kigo Linda Security 🛡️
                 </a>
-                <a href="#dispatch-system" class="hover:text-yellow-400 transition">Boda Dispatch 🏍️</a>
-                <a href="#retail-msme" class="hover:text-yellow-400 transition">MSME Sales 💼</a>
-                <a href="#agro-soko" class="hover:text-yellow-400 transition">Agro-Soko 🌾</a>
-                <a href="#triggers" class="hover:text-yellow-400 transition">Live Triggers ⚡</a>
+                <a href="#hardware-store" class="hover:text-yellow-400 transition">Off-Grid Gear 🔦</a>
+                <a href="#modules" class="hover:text-yellow-400 transition">Commerce & Agro 🌾</a>
+                <a href="#triggers" class="hover:text-yellow-400 transition">Live Commands ⚡</a>
             </div>
 
             <div class="flex items-center gap-3">
                 <a href="tel:+254724249857" class="hidden sm:flex text-xs font-semibold text-gray-300 hover:text-yellow-400 px-3 py-2 transition items-center gap-1.5">
-                    <span>📞 0724249857</span>
+                    <span>📞 0724 249 857</span>
                 </a>
-                <a href="https://wa.me/254738071393?text=kigo%20elnino" target="_blank" class="btn-wa px-5 py-2.5 rounded-full text-sm flex items-center gap-2 shadow-lg">
+                <a href="https://wa.me/254738071393?text=talk%20to%20linda" target="_blank" class="btn-wa px-5 py-2.5 rounded-full text-sm flex items-center gap-2 shadow-lg">
                     <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-                    <span>Test on WhatsApp</span>
+                    <span>Chat on WhatsApp</span>
                 </a>
             </div>
         </div>
@@ -162,168 +144,236 @@
             
             <div class="lg:col-span-7">
                 <div class="flex flex-wrap items-center gap-2 mb-6">
-                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-sky text-xs font-semibold uppercase tracking-wider">
-                        <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
-                        El Niño 2026 Emergency Terminal Active
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-yellow-400 animate-pulse"></span>
+                        WangwanaTech • Maua & Nairobi
                     </span>
-                    <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider">
-                        Kenya Multi-Agency Rail
+                    <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full badge-wa text-xs font-semibold uppercase tracking-wider">
+                        Zero-App WhatsApp Operating System
                     </span>
                 </div>
                 
                 <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold leading-[1.08] mb-6">
-                    Autonomous Ground Truth. <br>
-                    <span class="gradient-text-sky">Disaster Telemetry</span> & <br>
-                    <span class="gradient-text-gold">Commerce on WhatsApp.</span>
+                    Protect Your Homestead. <br>
+                    <span class="gradient-text-gold">Automate Your Hustle</span> <br>
+                    <span class="gradient-text-emerald">Right on WhatsApp.</span>
                 </h1>
                 
                 <p class="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl font-light leading-relaxed">
-                    From automated MSME retail sales and Boda Boda dispatch to <strong class="text-white font-semibold">life-saving El Niño flood telemetry</strong>. Kiggo turns WhatsApp into a live command center: logging epidemic outbreaks, routing relief supplies, and estimating agricultural loss & damage in seconds.
+                    Built for real Kenyan ground conditions—from rural homesteads and poultry coops to roadside shops and farm gates. <strong class="text-white font-semibold">Kigo Linda</strong> locks down your perimeter with off-grid solar security, while Kigo's business engine runs 24/7 sales, M-Pesa order tracking, and Boda dispatch.
                 </p>
 
                 <div class="flex flex-wrap gap-4 mb-10">
-                    <a href="https://wa.me/254738071393?text=kigo%20elnino" target="_blank" class="btn-wa px-8 py-4 rounded-xl text-base flex items-center gap-3 shadow-xl">
-                        <span>Launch WhatsApp Terminal</span>
+                    <a href="https://wa.me/254738071393?text=talk%20to%20linda" target="_blank" class="btn-gold px-8 py-4 rounded-xl text-base flex items-center gap-3 shadow-xl">
+                        <span>Activate Kigo Linda 🛡️</span>
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                     </a>
-                    <a href="#climate-emergency" class="border border-sky-400/30 hover:border-sky-400 bg-sky-500/10 px-8 py-4 rounded-xl text-base hover:bg-sky-500/20 transition flex items-center gap-2 text-sky-200">
-                        <span>Explore El Niño Sentry ⛈️</span>
+                    <a href="#hardware-store" class="border border-emerald-400/30 hover:border-emerald-400 bg-emerald-500/10 px-8 py-4 rounded-xl text-base hover:bg-emerald-500/20 transition flex items-center gap-2 text-emerald-200">
+                        <span>Browse Solar & Alarm Gear 🔦</span>
                     </a>
                 </div>
 
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs text-gray-400">
                     <div class="p-3 rounded-lg bg-white/5 border border-white/5">
-                        <span class="block font-bold text-sky-400 mb-0.5">⛈️ Flood Sentry</span>
-                        <span>Early Warning & Rules</span>
+                        <span class="block font-bold text-yellow-400 mb-0.5">🛡️ Kigo Linda</span>
+                        <span>110dB & Solar Security</span>
                     </div>
                     <div class="p-3 rounded-lg bg-white/5 border border-white/5">
-                        <span class="block font-bold text-red-400 mb-0.5">🚨 Epidemic Tracker</span>
-                        <span>WASH & Cholera Alerts</span>
+                        <span class="block font-bold text-emerald-400 mb-0.5">💼 MSME Cashier</span>
+                        <span>24/7 Sales & M-Pesa</span>
                     </div>
                     <div class="p-3 rounded-lg bg-white/5 border border-white/5">
-                        <span class="block font-bold text-yellow-400 mb-0.5">🌾 Loss Ticketing</span>
-                        <span>Climate Finance Ready</span>
+                        <span class="block font-bold text-green-400 mb-0.5">🌾 Agro-Soko</span>
+                        <span>Direct Farm Trade</span>
                     </div>
                     <div class="p-3 rounded-lg bg-white/5 border border-white/5">
-                        <span class="block font-bold text-emerald-400 mb-0.5">🏍️ Boda Dispatch</span>
-                        <span>Auto-assign Logistics</span>
+                        <span class="block font-bold text-amber-300 mb-0.5">🏍️ Boda Dispatch</span>
+                        <span>Instant Rider Routing</span>
                     </div>
                 </div>
             </div>
 
-            <!-- Live Multi-Tab Telemetry Mockup -->
+            <!-- Live Multi-Module Activity Feed -->
             <div class="lg:col-span-5 relative">
-                <div class="glass-card-climate rounded-3xl p-6 shadow-2xl relative z-10 border border-sky-400/30">
+                <div class="glass-card-linda rounded-3xl p-6 shadow-2xl relative z-10 border border-yellow-400/30">
                     <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-4">
                         <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-sky-400 to-emerald-500 flex items-center justify-center font-bold text-black text-sm">K</div>
+                            <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-yellow-400 to-emerald-500 flex items-center justify-center font-bold text-black text-sm">K</div>
                             <div>
-                                <h4 class="font-bold text-sm text-white">Kiggo Multi-Tab Live Telemetry</h4>
-                                <span class="text-[11px] text-sky-300 flex items-center gap-1.5">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-ping"></span>
-                                    WhatsApp ──► AI Parser ──► Google Sheet Ops
+                                <h4 class="font-bold text-sm text-white">Kigo Live Ground Matrix</h4>
+                                <span class="text-[11px] text-emerald-300 flex items-center gap-1.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                                    WhatsApp ──► AI Concierge ──► Instant Action
                                 </span>
                             </div>
                         </div>
-                        <span class="badge-sos text-[10px] px-2.5 py-1 rounded-full font-bold uppercase">LIVE FEED</span>
+                        <span class="badge-wa text-[10px] px-2.5 py-1 rounded-full font-bold uppercase">ONLINE</span>
                     </div>
 
-                    <!-- Live Feed Items Representing Tabs -->
                     <div class="space-y-3 text-xs">
-                        <div class="bg-red-950/40 border border-red-500/30 p-3 rounded-2xl">
-                            <div class="flex justify-between items-center text-[10px] text-red-300 mb-1 font-mono">
-                                <span>TAB: HEALTH (WASH)</span>
-                                <span>SEVERITY: HIGH</span>
-                            </div>
-                            <p class="text-gray-200"><strong>Mathare:</strong> Sewage entered borehole; children showing acute diarrhea symptoms. MoH alerted.</p>
-                        </div>
-
-                        <div class="bg-sky-950/40 border border-sky-500/30 p-3 rounded-2xl">
-                            <div class="flex justify-between items-center text-[10px] text-sky-300 mb-1 font-mono">
-                                <span>TAB: RELIEF</span>
-                                <span>PRIORITY: CRITICAL</span>
-                            </div>
-                            <p class="text-gray-200"><strong>Ahero Primary Camp:</strong> 120 displaced families require 50 blankets & clean water. Auto-routed to relief desk.</p>
-                        </div>
-
                         <div class="bg-yellow-950/40 border border-yellow-500/30 p-3 rounded-2xl">
                             <div class="flex justify-between items-center text-[10px] text-yellow-300 mb-1 font-mono">
-                                <span>TAB: LOSSES (CLIMATE CLAIM)</span>
-                                <span>TICKET: #ELN-2026-9408</span>
+                                <span>KIGO LINDA • SECURITY KIT</span>
+                                <span>OFF-GRID READY</span>
                             </div>
-                            <p class="text-gray-200"><strong>Ruiru Smallholder:</strong> Submerged farm; 200 poultry + 1 acre spinach destroyed. <strong>Est. Value: KES 180,000</strong>.</p>
+                            <p class="text-gray-200"><strong>Kiluli Homestead:</strong> 2x Kinbar 110dB Alarm Padlocks + 77-LED Solar CCTV Light dispatched for poultry coop & gate protection.</p>
+                        </div>
+
+                        <div class="bg-emerald-950/40 border border-emerald-500/30 p-3 rounded-2xl">
+                            <div class="flex justify-between items-center text-[10px] text-emerald-300 mb-1 font-mono">
+                                <span>KIGO RADA • CONTENT STUDIO</span>
+                                <span>VIRAL SCRIPT READY</span>
+                            </div>
+                            <p class="text-gray-200"><strong>TikTok / Status Hook:</strong> Generated 15-sec Sheng & Swahili alert exposing night chicken thieves and KPLC blackout risks.</p>
+                        </div>
+
+                        <div class="bg-white/5 border border-white/10 p-3 rounded-2xl">
+                            <div class="flex justify-between items-center text-[10px] text-green-300 mb-1 font-mono">
+                                <span>AGRO-SOKO & MSME DESK</span>
+                                <span>TICKET #KGO-2026</span>
+                            </div>
+                            <p class="text-gray-200"><strong>Maua Trade Hub:</strong> 2,500kg Macadamia lot matched with verified buyer; Boda rider assigned for local parcel drop.</p>
                         </div>
                     </div>
                 </div>
-                <div class="absolute -top-6 -right-6 w-full h-full bg-sky-400/10 rounded-3xl -z-0 blur-2xl"></div>
+                <div class="absolute -top-6 -right-6 w-full h-full bg-yellow-400/10 rounded-3xl -z-0 blur-2xl"></div>
             </div>
 
         </div>
     </section>
 
-    <!-- NEW SECTION: EL NIÑO CLIMATE EMERGENCY TERMINAL -->
-    <section id="climate-emergency" class="py-24 px-6 bg-[#031d16] border-y border-sky-500/20 relative">
+    <!-- FLAGSHIP SECTION: KIGO LINDA SECURITY & CONTENT ENGINE -->
+    <section id="kigo-linda" class="py-24 px-6 bg-[#031d16] border-y border-yellow-500/20 relative">
         <div class="max-w-7xl mx-auto">
-            <div class="text-center max-w-3xl mx-auto mb-20">
-                <span class="badge-sky px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">Humanitarian Architecture</span>
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="badge-gold px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">Compound Protection & Street Intelligence</span>
                 <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">
-                    The El Niño 2026 <span class="gradient-text-sky">Response Terminal</span>
+                    Meet <span class="gradient-text-gold">Kigo Linda</span> — Your Digital Askari
                 </h2>
                 <p class="text-gray-300 text-base sm:text-lg">
-                    Disasters don't wait for paperwork. Kiggo turns ordinary WhatsApp messages into structured, multi-agency humanitarian telemetry in under 2 seconds.
+                    Hard economic times demand smart security that doesn't depend on KPLC tokens, home Wi-Fi, or expensive monthly guard salaries. Kigo Linda equips your compound and creates street-smart awareness content.
                 </p>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                <!-- Feature 1: Early Warning -->
-                <div class="glass-card-climate p-6 rounded-3xl flex flex-col justify-between">
+            <div class="grid md:grid-cols-3 gap-6 mb-16">
+                <!-- Pillar 1 -->
+                <div class="glass-card-linda p-7 rounded-3xl flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-2xl bg-sky-500/20 border border-sky-400/30 flex items-center justify-center text-2xl mb-5">⛈️</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Early Warning & Rules</h3>
-                        <p class="text-gray-300 text-xs leading-relaxed mb-4">
-                            Dispatches verified KMD forecasts, national emergency hotlines (Red Cross 1199, Police 112/999), and vital survival rules (15cm moving water rule, 30cm car sweep rule).
+                        <div class="w-12 h-12 rounded-2xl bg-yellow-500/20 border border-yellow-400/30 flex items-center justify-center text-2xl mb-5">🛡️</div>
+                        <h3 class="text-xl font-bold text-white mb-2">Smart Compound Audit</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Tell Kigo Linda what you want to guard—a poultry house, roadside duka, perimeter gate, or farm store—and get an instant, budget-friendly setup using plug-and-play solar and alarm gear.
                         </p>
                     </div>
-                    <code class="block bg-black/40 p-2.5 rounded-lg text-[11px] text-sky-300 font-mono">kigo elnino [area]</code>
+                    <code class="block bg-black/40 p-2.5 rounded-lg text-xs text-yellow-300 font-mono">kigo linda protect my chicken coop</code>
                 </div>
 
-                <!-- Feature 2: Outbreak Sentry -->
-                <div class="glass-card-climate p-6 rounded-3xl flex flex-col justify-between border-red-500/30">
+                <!-- Pillar 2 -->
+                <div class="glass-card-linda p-7 rounded-3xl flex flex-col justify-between border-red-500/30">
                     <div>
-                        <div class="w-12 h-12 rounded-2xl bg-red-500/20 border border-red-400/30 flex items-center justify-center text-2xl mb-5">🚨</div>
-                        <h3 class="text-xl font-bold text-white mb-2">WASH & Epidemic Sentry</h3>
-                        <p class="text-gray-300 text-xs leading-relaxed mb-4">
-                            Early detection of waterborne epidemics (Cholera, Typhoid, Acute Diarrhea). Automatically flags outbreak clusters and pushes alerts to MoH sub-county teams.
+                        <div class="w-12 h-12 rounded-2xl bg-red-500/20 border border-red-400/30 flex items-center justify-center text-2xl mb-5">🎙️</div>
+                        <h3 class="text-xl font-bold text-white mb-2">Thief Roast & Viral Scripts</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Turn everyday rural and urban security realities into punchy TikTok scripts, WhatsApp Status hooks, and community alerts that expose petty thieves and educate neighbors on self-defense.
                         </p>
                     </div>
-                    <code class="block bg-black/40 p-2.5 rounded-lg text-[11px] text-red-300 font-mono">kigo outbreak [symptoms]</code>
+                    <code class="block bg-black/40 p-2.5 rounded-lg text-xs text-red-300 font-mono">kigo linda tiktok [topic]</code>
                 </div>
 
-                <!-- Feature 3: Relief Logistics -->
-                <div class="glass-card-climate p-6 rounded-3xl flex flex-col justify-between">
+                <!-- Pillar 3 -->
+                <div class="glass-card-linda p-7 rounded-3xl flex flex-col justify-between border-emerald-500/30">
                     <div>
-                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-400/30 flex items-center justify-center text-2xl mb-5">🚁</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Relief Needs Dispatch</h3>
-                        <p class="text-gray-300 text-xs leading-relaxed mb-4">
-                            Converts community distress calls into structured logistics requests (clean water, AquaGuard, blankets, rations), logging directly into relief distribution manifests.
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-400/30 flex items-center justify-center text-2xl mb-5">📦</div>
+                        <h3 class="text-xl font-bold text-white mb-2">Direct Hardware Dispatch</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Order standalone alarm padlocks, motion-sensor solar wall lights, and magnetic door alarms directly on WhatsApp with fast parcel delivery from Maua and Nairobi.
                         </p>
                     </div>
-                    <code class="block bg-black/40 p-2.5 rounded-lg text-[11px] text-emerald-300 font-mono">kigo relief [camp & needs]</code>
+                    <code class="block bg-black/40 p-2.5 rounded-lg text-xs text-emerald-300 font-mono">kigo linda catalog</code>
                 </div>
+            </div>
 
-                <!-- Feature 4: Loss & Damage -->
-                <div class="glass-card-climate p-6 rounded-3xl flex flex-col justify-between border-yellow-500/30">
+            <!-- Hardware Catalog Grid -->
+            <div id="hardware-store" class="pt-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-8 gap-4">
                     <div>
-                        <div class="w-12 h-12 rounded-2xl bg-yellow-500/20 border border-yellow-400/30 flex items-center justify-center text-2xl mb-5">🎫</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Loss & Damage Passports</h3>
-                        <p class="text-gray-300 text-xs leading-relaxed mb-4">
-                            Smallholders report submerged crops and dead livestock. The AI estimates financial loss in KES and issues a digital ticket, making farmers audit-ready for climate compensation funds.
-                        </p>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Plug & Play • Zero Wiring • Zero KPLC Needed</span>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Kigo Linda Off-Grid Security Gear</h3>
                     </div>
-                    <code class="block bg-black/40 p-2.5 rounded-lg text-[11px] text-yellow-300 font-mono">kigo loss [farm loss]</code>
+                    <a href="https://wa.me/254738071393?text=kigo%20linda%20catalog" target="_blank" class="text-sm font-bold text-yellow-400 hover:text-yellow-300 underline">
+                        Request Full Price List on WhatsApp →
+                    </a>
                 </div>
 
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Item 1 -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-2xl">🔒</span>
+                                <span class="badge-alert text-[10px] font-bold px-2 py-0.5 rounded uppercase">110dB Siren</span>
+                            </div>
+                            <h4 class="font-bold text-lg text-white mb-1">Kinbar 110dB Alarm Padlock</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed mb-4">
+                                Heavy-duty hardened steel padlock. Triggers an ear-splitting 110dB siren the instant anyone tampers with, shakes, or tries to cut the shackle. Ideal for gates, shops, and poultry coops.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20the%20Kinbar%20110dB%20Alarm%20Padlock" target="_blank" class="block text-center bg-white/10 hover:bg-yellow-400 hover:text-black text-white py-2.5 rounded-xl text-xs font-bold transition">
+                            Order via Kigo Linda
+                        </a>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-2xl">📹</span>
+                                <span class="badge-gold text-[10px] font-bold px-2 py-0.5 rounded uppercase">Solar + Motion</span>
+                            </div>
+                            <h4 class="font-bold text-lg text-white mb-1">77-LED Solar CCTV Light</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed mb-4">
+                                Looks like a real surveillance camera with a blinking red deterrent LED. Charges all day via solar panel and blasts bright floodlight the second movement enters your yard.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20the%2077-LED%20Solar%20CCTV%20Light" target="_blank" class="block text-center bg-white/10 hover:bg-yellow-400 hover:text-black text-white py-2.5 rounded-xl text-xs font-bold transition">
+                            Order via Kigo Linda
+                        </a>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-2xl">🚪</span>
+                                <span class="badge-wa text-[10px] font-bold px-2 py-0.5 rounded uppercase">Instant Entry Alert</span>
+                            </div>
+                            <h4 class="font-bold text-lg text-white mb-1">Magnetic Door & Window Alarms</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed mb-4">
+                                Peel-and-stick wireless sensors for doors, mabati windows, and store shutters. Sounds a loud alarm immediately if a door or window is forced open at night.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20Magnetic%20Door%20and%20Window%20Alarms" target="_blank" class="block text-center bg-white/10 hover:bg-yellow-400 hover:text-black text-white py-2.5 rounded-xl text-xs font-bold transition">
+                            Order via Kigo Linda
+                        </a>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-2xl">🔦</span>
+                                <span class="badge-gold text-[10px] font-bold px-2 py-0.5 rounded uppercase">Blackout Ready</span>
+                            </div>
+                            <h4 class="font-bold text-lg text-white mb-1">Solar Motion Lights & 75W Torches</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed mb-4">
+                                High-lumen PIR motion-sensor wall lamps, solar alarm lights, and heavy-duty 75W rechargeable LED torches built for compound patrols and KPLC blackouts.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20Solar%20Motion%20Lights%20and%2075W%20Torches" target="_blank" class="block text-center bg-white/10 hover:bg-yellow-400 hover:text-black text-white py-2.5 rounded-xl text-xs font-bold transition">
+                            Order via Kigo Linda
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -331,43 +381,43 @@
     <!-- Core Business Capabilities Grid -->
     <section id="modules" class="py-24 px-6">
         <div class="max-w-7xl mx-auto">
-            <div class="text-center max-w-3xl mx-auto mb-20">
-                <span class="badge-gold px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">The Kiggo Engine</span>
-                <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">Built for Kenyan Operational Realities</h2>
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="badge-gold px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">The Kigo Engine</span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">Built for Everyday Kenyan Hustles</h2>
                 <p class="text-gray-400 text-base sm:text-lg">
-                    Whether coordinating urban retail deliveries, aggregating rural smallholder harvests, or managing crisis telemetry.
+                    One WhatsApp brain powering retail shops, local delivery riders, agricultural trade, and grassroots intelligence.
                 </p>
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 
-                <!-- Pillar 1: Boda Boda Dispatch -->
-                <div id="dispatch-system" class="glass-card p-8 rounded-3xl flex flex-col justify-between border-yellow-400/30">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center text-3xl mb-6">🏍️</div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">Boda Dispatch System</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                            Eliminates phone tag between shop owners, buyers, and delivery riders. The moment payment is locked, Kiggo dispatches drop-off coordinates directly to your fleet of trusted riders.
-                        </p>
-                    </div>
-                    <div class="border-t border-white/10 pt-4 text-xs text-yellow-400 font-semibold flex items-center justify-between">
-                        <span>Instant Rider Alerts</span>
-                        <span>Zero Delivery Delays</span>
-                    </div>
-                </div>
-
-                <!-- Pillar 2: Retail & MSME -->
+                <!-- Pillar 1: Retail & MSME -->
                 <div id="retail-msme" class="glass-card p-8 rounded-3xl flex flex-col justify-between">
                     <div>
                         <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-3xl mb-6">💼</div>
                         <h3 class="text-2xl font-bold mb-3 text-white">24/7 Retail Sales Concierge</h3>
                         <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                            Autonomous WhatsApp storefront for physical shops, boutiques, and pharmacies. Showcases inventory photos, negotiates bottom prices, and verifies M-Pesa payments while you sleep.
+                            Turns your WhatsApp into an automated shop attendant. Shares product photos, negotiates within your set bottom prices, and locks customer orders while you focus on restocking.
                         </p>
                     </div>
                     <div class="border-t border-white/10 pt-4 text-xs text-emerald-400 font-semibold flex items-center justify-between">
-                        <span>Dynamic Bargaining</span>
-                        <span>M-Pesa Verification</span>
+                        <span>Smart Price Guardrails</span>
+                        <span>Instant Photo Catalog</span>
+                    </div>
+                </div>
+
+                <!-- Pillar 2: Boda Dispatch -->
+                <div id="dispatch-system" class="glass-card p-8 rounded-3xl flex flex-col justify-between border-yellow-400/30">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center text-3xl mb-6">🏍️</div>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Boda & Parcel Dispatch</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Eliminates endless phone calls between shops, buyers, and riders. Once an order is confirmed, Kigo routes drop-off details straight to trusted riders or parcel offices.
+                        </p>
+                    </div>
+                    <div class="border-t border-white/10 pt-4 text-xs text-yellow-400 font-semibold flex items-center justify-between">
+                        <span>Instant Rider Alerts</span>
+                        <span>Zero Delivery Friction</span>
                     </div>
                 </div>
 
@@ -375,14 +425,14 @@
                 <div id="agro-soko" class="glass-card p-8 rounded-3xl flex flex-col justify-between">
                     <div>
                         <div class="w-14 h-14 rounded-2xl bg-green-500/10 border border-green-500/20 flex items-center justify-center text-3xl mb-6">🌾</div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">Agro-Soko Aggregation</h3>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Agro-Soko Trade Desk</h3>
                         <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                            Smallholders list crops via WhatsApp (Macadamia, Avocado, Potatoes, Miraa). Kiggo aggregates volume clusters, generates verified digital trade tickets, and syncs directly to export packhouse spreadsheets.
+                            Farmers list harvests directly on WhatsApp—Macadamia, Hass Avocado, Miraa, or Potatoes. Kigo generates digital trade tickets and syncs lot volumes to buyer ledgers.
                         </p>
                     </div>
                     <div class="border-t border-white/10 pt-4 text-xs text-green-400 font-semibold flex items-center justify-between">
-                        <span>Direct Farm Gate Price</span>
-                        <span>Live Database Sync</span>
+                        <span>Direct Farm Gate Prices</span>
+                        <span>Live Sheet Sync</span>
                     </div>
                 </div>
 
@@ -394,96 +444,96 @@
     <section id="triggers" class="py-24 px-6 bg-black/30 border-y border-white/5">
         <div class="max-w-7xl mx-auto">
             <div class="text-center max-w-2xl mx-auto mb-16">
-                <span class="badge-gold px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">Command Terminal</span>
-                <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">Test Live on WhatsApp</h2>
+                <span class="badge-gold px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">Try It Live</span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">WhatsApp Command Playground</h2>
                 <p class="text-gray-400 text-sm sm:text-base">
-                    Send any of these verified commands to <a href="https://wa.me/254738071393" target="_blank" class="text-yellow-400 font-bold underline">+254 738 071393</a> to test the live neural matrix:
+                    Message <a href="https://wa.me/254738071393" target="_blank" class="text-yellow-400 font-bold underline">+254 738 071393</a> with any of these commands to test Kigo live:
                 </p>
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 
-                <!-- Trigger 1: El Niño Alert -->
-                <div class="glass-card-climate p-6 rounded-2xl">
+                <!-- Trigger 1: Kigo Linda Security Advice -->
+                <div class="glass-card-linda p-6 rounded-2xl">
                     <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-sky-400 uppercase tracking-wider">Climate Emergency</span>
-                        <span class="text-xs bg-sky-500/20 px-2 py-0.5 rounded text-sky-300">Live KMD / Red Cross</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-sky-200 font-mono mb-3 select-all">
-                        kigo elnino What are the emergency hotlines and red zones for floods?
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Delivers verified national hotlines (Red Cross 1199, Police 112) and the 15cm survival rule.
-                    </p>
-                </div>
-
-                <!-- Trigger 2: Outbreak Alert -->
-                <div class="glass-card p-6 rounded-2xl border-red-500/30">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-red-400 uppercase tracking-wider">WASH / Epidemic</span>
-                        <span class="text-xs bg-red-500/20 px-2 py-0.5 rounded text-red-300">Health Sentry</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-red-200 font-mono mb-3 select-all">
-                        kigo outbreak Sewage entered our borehole in Mathare and children have severe diarrhea.
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Extracts threat level, issues immediate boiling advisory, and logs to Health Ops.
-                    </p>
-                </div>
-
-                <!-- Trigger 3: Relief Request -->
-                <div class="glass-card p-6 rounded-2xl border-emerald-500/30">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Relief Logistics</span>
-                        <span class="text-xs bg-emerald-500/20 px-2 py-0.5 rounded text-emerald-300">Aid Registry</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-emerald-200 font-mono mb-3 select-all">
-                        kigo relief Displaced families at Ahero primary school need 50 blankets and clean water.
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Tags location, required supplies, and critical severity to central relief manifests.
-                    </p>
-                </div>
-
-                <!-- Trigger 4: Loss & Damage -->
-                <div class="glass-card p-6 rounded-2xl border-yellow-500/30">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-yellow-400 uppercase tracking-wider">Climate Finance</span>
-                        <span class="text-xs bg-yellow-500/20 px-2 py-0.5 rounded text-yellow-300">Digital Passport</span>
+                        <span class="text-xs font-bold text-yellow-400 uppercase tracking-wider">Kigo Linda Security</span>
+                        <span class="text-xs bg-yellow-500/20 px-2 py-0.5 rounded text-yellow-300">Compound Advisor</span>
                     </div>
                     <code class="block bg-black/50 p-3 rounded-xl text-xs text-yellow-200 font-mono mb-3 select-all">
-                        kigo loss Floodwaters submerged my farm in Ruiru destroying 200 chickens and 1 acre of spinach.
+                        kigo linda How do I secure my chicken coop and gate without KPLC power?
                     </code>
                     <p class="text-gray-400 text-xs leading-relaxed">
-                        Estimates economic damage in KES and issues a verified digital claim ticket.
+                        Recommends the exact off-grid combination of 110dB alarm padlocks, motion solar lights, and magnetic sensors.
                     </p>
                 </div>
 
-                <!-- Trigger 5: Agro-Soko -->
+                <!-- Trigger 2: Kigo Linda Content & Roast -->
+                <div class="glass-card p-6 rounded-2xl border-red-500/30">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-bold text-red-400 uppercase tracking-wider">Kigo Linda Content</span>
+                        <span class="text-xs bg-red-500/20 px-2 py-0.5 rounded text-red-300">TikTok & Status Roast</span>
+                    </div>
+                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-red-200 font-mono mb-3 select-all">
+                        kigo linda tiktok Write a funny Sheng script roasting chicken thieves when a 110dB padlock goes off
+                    </code>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Generates a viral 15-second TikTok voiceover script and WhatsApp Status caption ready to post.
+                    </p>
+                </div>
+
+                <!-- Trigger 3: Kigo Rada Daily News -->
+                <div class="glass-card p-6 rounded-2xl border-emerald-500/30">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Kigo Rada</span>
+                        <span class="text-xs bg-emerald-500/20 px-2 py-0.5 rounded text-emerald-300">Live Kenya Pulse</span>
+                    </div>
+                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-emerald-200 font-mono mb-3 select-all">
+                        kigo rada
+                    </code>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Pulls live Kenyan headlines and synthesizes street, economic, and social trends in seconds.
+                    </p>
+                </div>
+
+                <!-- Trigger 4: Agro-Soko -->
                 <div class="glass-card p-6 rounded-2xl">
                     <div class="flex items-center justify-between mb-3">
                         <span class="text-xs font-bold text-green-400 uppercase tracking-wider">Agro-Soko</span>
-                        <span class="text-xs bg-green-500/20 px-2 py-0.5 rounded text-green-300">Live Trade Ticket</span>
+                        <span class="text-xs bg-green-500/20 px-2 py-0.5 rounded text-green-300">Digital Trade Ticket</span>
                     </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-yellow-300 font-mono mb-3 select-all">
+                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-green-200 font-mono mb-3 select-all">
                         kigo soko I have 2,500kg Macadamia nuts in Muthara at 95 bob
                     </code>
                     <p class="text-gray-400 text-xs leading-relaxed">
-                        Generates a digital trade ticket and writes directly to central commodity spreadsheets.
+                        Creates a verified produce listing ticket and syncs directly to commodity buyer sheets.
                     </p>
                 </div>
 
-                <!-- Trigger 6: Infrastructure Grievance -->
+                <!-- Trigger 5: Fikra Analyst -->
                 <div class="glass-card p-6 rounded-2xl">
                     <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Civic Grievance</span>
-                        <span class="text-xs bg-orange-500/20 px-2 py-0.5 rounded text-orange-300">County CRM</span>
+                        <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">Fikra (Mwangalizi)</span>
+                        <span class="text-xs bg-amber-500/20 px-2 py-0.5 rounded text-amber-200">Systemic Analysis</span>
                     </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-orange-200 font-mono mb-3 select-all">
-                        kigo report The main bridge in Kianjai has collapsed and cut off transport.
+                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-amber-200 font-mono mb-3 select-all">
+                        kigo fikra Why are rural youth turning to digital hustles and solar off-grid living?
                     </code>
                     <p class="text-gray-400 text-xs leading-relaxed">
-                        Extracts ward and infrastructure failure directly into the county maintenance ledger.
+                        Strips away surface PR to deliver sharp structural and economic analysis.
+                    </p>
+                </div>
+
+                <!-- Trigger 6: Civic Report -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Community Ledger</span>
+                        <span class="text-xs bg-orange-500/20 px-2 py-0.5 rounded text-orange-300">Grassroots CRM</span>
+                    </div>
+                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-orange-200 font-mono mb-3 select-all">
+                        kigo report Streetlights along Kiluli road are out and insecurity is rising
+                    </code>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Logs ward-level infrastructure and security reports into a structured community ledger.
                     </p>
                 </div>
 
@@ -491,66 +541,66 @@
         </div>
     </section>
 
-    <!-- Modular Deployment Tiers -->
-    <section class="py-24 px-6 bg-black/30 border-t border-white/5">
+    <!-- Solutions & Packages -->
+    <section class="py-24 px-6 border-t border-white/5">
         <div class="max-w-6xl mx-auto">
             <div class="text-center max-w-2xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold mb-4">Modular Deployment Tiers</h2>
-                <p class="text-gray-400 text-sm sm:text-base">Engineered for businesses, farm aggregators, and humanitarian teams.</p>
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">Deploy Kigo for Your Compound or Business</h2>
+                <p class="text-gray-400 text-sm sm:text-base">Practical, zero-fluff setups built for Kenyan homes, shops, and cooperatives.</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
                 
-                <!-- Tier 1 -->
+                <!-- Card 1: Kigo Linda Security -->
+                <div class="glass-card-linda p-8 rounded-3xl border-yellow-400/50 flex flex-col justify-between relative shadow-xl">
+                    <div class="absolute -top-3 right-6 bg-yellow-400 text-black text-[10px] font-black px-3 py-1 rounded-full uppercase">Featured</div>
+                    <div>
+                        <span class="badge-gold text-[11px] font-bold px-2.5 py-1 rounded-full uppercase mb-4 inline-block">Homestead & Shop Security</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Kigo Linda Kits</h3>
+                        <p class="text-gray-400 text-xs mb-6">For homes, poultry coops, gates, and roadside retail shops.</p>
+                        
+                        <ul class="space-y-3 text-xs text-gray-300 mb-8">
+                            <li class="flex items-center gap-2">✅ Kinbar 110dB Tamper-Siren Padlocks</li>
+                            <li class="flex items-center gap-2">✅ 77-LED Solar Dummy CCTV Motion Lights</li>
+                            <li class="flex items-center gap-2">✅ Wireless Magnetic Door & Window Alarms</li>
+                            <li class="flex items-center gap-2">✅ WhatsApp Security Setup & Content Studio</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/254738071393?text=talk%20to%20linda" target="_blank" class="block text-center btn-gold py-3.5 rounded-xl font-bold text-sm">Chat with Kigo Linda</a>
+                </div>
+
+                <!-- Card 2: MSME & Dispatch -->
                 <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
                     <div>
                         <span class="badge-wa text-[11px] font-bold px-2.5 py-1 rounded-full uppercase mb-4 inline-block">Commerce & Trade</span>
-                        <h3 class="text-2xl font-bold text-white mb-2">MSME & Dispatch</h3>
-                        <p class="text-gray-400 text-xs mb-6">For physical shops, boutiques, pharmacies, and merchants.</p>
+                        <h3 class="text-2xl font-bold text-white mb-2">MSME & Boda Dispatch</h3>
+                        <p class="text-gray-400 text-xs mb-6">For retail shops, boutiques, pharmacies, and local merchants.</p>
                         
                         <ul class="space-y-3 text-xs text-gray-300 mb-8">
-                            <li class="flex items-center gap-2">✅ 24/7 Autonomous Sales Concierge</li>
-                            <li class="flex items-center gap-2">✅ Dynamic Price Negotiation Engine</li>
-                            <li class="flex items-center gap-2">✅ Automated Boda Boda Dispatch Alerts</li>
-                            <li class="flex items-center gap-2">✅ M-Pesa Order Verification</li>
+                            <li class="flex items-center gap-2">✅ 24/7 Autonomous WhatsApp Sales Agent</li>
+                            <li class="flex items-center gap-2">✅ Dynamic Bottom-Price Negotiation Guard</li>
+                            <li class="flex items-center gap-2">✅ Automated Boda Boda Rider Dispatch</li>
+                            <li class="flex items-center gap-2">✅ Instant Product Photo & Catalog Sharing</li>
                         </ul>
                     </div>
                     <a href="https://wa.me/254738071393?text=talk%20to%20demo" target="_blank" class="block text-center border border-emerald-400 text-emerald-400 hover:bg-emerald-400 hover:text-black py-3 rounded-xl font-bold text-sm transition">Deploy MSME Agent</a>
                 </div>
 
-                <!-- Tier 2 -->
-                <div class="glass-card-climate p-8 rounded-3xl border-sky-400/50 flex flex-col justify-between relative shadow-xl">
-                    <div class="absolute -top-3 right-6 bg-sky-400 text-black text-[10px] font-black px-3 py-1 rounded-full uppercase">Civic & Relief</div>
-                    <div>
-                        <span class="badge-sky text-[11px] font-bold px-2.5 py-1 rounded-full uppercase mb-4 inline-block">Climate & Emergency</span>
-                        <h3 class="text-2xl font-bold text-white mb-2">Humanitarian Sentry</h3>
-                        <p class="text-gray-400 text-xs mb-6">For County EOCs, Red Cross branches, and relief funds.</p>
-                        
-                        <ul class="space-y-3 text-xs text-gray-300 mb-8">
-                            <li class="flex items-center gap-2">✅ Live 4-Tab Telemetry (Health, Relief, Losses, CRM)</li>
-                            <li class="flex items-center gap-2">✅ Real-Time Google Sheets Humanitarian Sync</li>
-                            <li class="flex items-center gap-2">✅ Digital Loss & Damage Ticketing (KES Estimator)</li>
-                            <li class="flex items-center gap-2">✅ Early Epidemic Outbreak Sentinel (WASH)</li>
-                        </ul>
-                    </div>
-                    <a href="https://wa.me/254738071393?text=kigo%20elnino" target="_blank" class="block text-center btn-wa py-3.5 rounded-xl font-bold text-sm">Deploy Emergency Sentry</a>
-                </div>
-
-                <!-- Tier 3 -->
+                <!-- Card 3: Agro-Soko -->
                 <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
                     <div>
                         <span class="badge-gold text-[11px] font-bold px-2.5 py-1 rounded-full uppercase mb-4 inline-block">Agri-Business</span>
                         <h3 class="text-2xl font-bold text-white mb-2">Agro-Soko Hub</h3>
-                        <p class="text-gray-400 text-xs mb-6">For cooperatives, aggregators, and fresh produce exporters.</p>
+                        <p class="text-gray-400 text-xs mb-6">For farmer groups, aggregators, and produce buyers.</p>
                         
                         <ul class="space-y-3 text-xs text-gray-300 mb-8">
-                            <li class="flex items-center gap-2">✅ Smallholder Harvest Digital Soko Tickets</li>
-                            <li class="flex items-center gap-2">✅ Real-Time Google Sheets Database Sync</li>
-                            <li class="flex items-center gap-2">✅ Batch Volume Aggregation Engine</li>
-                            <li class="flex items-center gap-2">✅ Pre-Harvest Buyer Connection Manifests</li>
+                            <li class="flex items-center gap-2">✅ Smallholder Digital Harvest Tickets</li>
+                            <li class="flex items-center gap-2">✅ Real-Time Google Sheets Ledger Sync</li>
+                            <li class="flex items-center gap-2">✅ Batch Volume Aggregation (Macadamia/Avocado)</li>
+                            <li class="flex items-center gap-2">✅ Direct Buyer-to-Farm Matching</li>
                         </ul>
                     </div>
-                    <a href="https://wa.me/254738071393?text=kigo%20soko" target="_blank" class="block text-center border border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black py-3 rounded-xl font-bold text-sm transition">Deploy Agro-Soko Hub</a>
+                    <a href="https://wa.me/254738071393?text=kigo%20soko" target="_blank" class="block text-center border border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black py-3 rounded-xl font-bold text-sm transition">Launch Agro-Soko</a>
                 </div>
 
             </div>
@@ -561,16 +611,16 @@
     <section class="py-24 px-6 bg-gradient-to-b from-transparent to-black/60 text-center border-t border-white/5">
         <div class="max-w-4xl mx-auto">
             <h2 class="text-3xl sm:text-5xl font-extrabold mb-6">
-                Ready to Upgrade Your <span class="gradient-text-sky">Operations on WhatsApp?</span>
+                Lock Down Your Perimeter. <span class="gradient-text-gold">Scale Your Hustle.</span>
             </h2>
             <p class="text-gray-300 text-base sm:text-lg mb-8 max-w-xl mx-auto font-light">
-                Connect directly on WhatsApp to test live capabilities or pilot an emergency response agent for your county, organization, or business.
+                Message Kigo directly on WhatsApp to order off-grid solar security kits, generate viral security content, or automate your business sales.
             </p>
             
             <div class="flex flex-wrap justify-center gap-4 mb-10">
-                <a href="https://wa.me/254738071393?text=kigo%20elnino" target="_blank" class="btn-wa px-10 py-4 rounded-full text-base sm:text-lg flex items-center gap-3">
+                <a href="https://wa.me/254738071393?text=talk%20to%20linda" target="_blank" class="btn-wa px-10 py-4 rounded-full text-base sm:text-lg flex items-center gap-3 shadow-xl">
                     <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-                    <span>Test on WhatsApp (+254 738 071393)</span>
+                    <span>Message Kigo on WhatsApp (+254 738 071393)</span>
                 </a>
             </div>
 
@@ -586,9 +636,8 @@
             </div>
 
             <div class="text-xs text-gray-500 flex flex-wrap justify-center gap-6">
-                <span>📍 Maua, Meru County</span>
-                <span>📍 Nairobi, Kenya</span>
-                <span>🎓 University of Nairobi Incubation Cohort 1</span>
+                <span>🏢 WangwanaTech (KangwanaTech)</span>
+                <span>📍 Kiluli, Maua (Meru County) & Nairobi</span>
             </div>
         </div>
     </section>
@@ -596,12 +645,12 @@
     <!-- Footer -->
     <footer class="py-12 px-6 border-t border-white/5 bg-black/40 text-center text-xs text-gray-500">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
-            <p>&copy; 2026 Kiggo Agentic Systems. Built in Maua & Nairobi for Africa.</p>
+            <p>&copy; 2026 WangwanaTech • Kigo OS. Built in Maua & Nairobi for Kenya.</p>
             <div class="flex flex-wrap justify-center gap-6">
-                <a href="tel:+254724249857" class="hover:text-yellow-400 transition">0724249857</a>
+                <a href="tel:+254724249857" class="hover:text-yellow-400 transition">0724 249 857</a>
                 <a href="mailto:roykangwana@gmail.com" class="hover:text-yellow-400 transition">roykangwana@gmail.com</a>
-                <a href="#climate-emergency" class="hover:text-sky-400 transition">El Niño Sentry</a>
-                <a href="#triggers" class="hover:text-yellow-400 transition">Live Triggers</a>
+                <a href="#kigo-linda" class="hover:text-yellow-400 transition">Kigo Linda Security</a>
+                <a href="#hardware-store" class="hover:text-yellow-400 transition">Solar & Alarm Gear</a>
             </div>
         </div>
     </footer>
