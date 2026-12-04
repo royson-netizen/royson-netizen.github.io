@@ -1,659 +1,606 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kigo OS | WhatsApp Operating System for Security, Commerce & Agro-Trade</title>
-    <meta name="description" content="Kigo OS by WangwanaTech: The WhatsApp Operating System for Kenya. Autonomous 24/7 retail sales, Kigo Linda solar perimeter security, Boda dispatch, and Agro-Soko aggregation.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-forest: #02241c;
-            --forest-card: #043328;
-            --gold: #fbbf24;
-            --gold-dark: #d97706;
-            --wa-green: #25D366;
-            --wa-dark: #075E54;
-            --alert-red: #ef4444;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WangwanaTech | Kigo AI & Linda Mwananchi Off-Grid Security</title>
+  <meta name="description" content="WangwanaTech — WhatsApp AI automation and Linda Mwananchi off-grid solar security, Tapo & 4G CCTV, and 110dB alarm systems in Maua, Meru & Nairobi." />
+  <style>
+    :root {
+      --blue-deep: #072f66;
+      --blue-primary: #0b4f9f;
+      --blue-bright: #1d63dc;
+      --blue-soft: #eef5ff;
+      --blue-border: #c5dcff;
+      --white: #ffffff;
+      --slate-900: #0f172a;
+      --slate-600: #475569;
+      --green-wa: #16a34a;
+    }
 
-        body {
-            font-family: 'Outfit', sans-serif;
-            background-color: var(--bg-forest);
-            color: #f8fafc;
-            overflow-x: hidden;
-            background-image: 
-                radial-gradient(circle at 15% 15%, rgba(251, 191, 36, 0.08), transparent 35%),
-                radial-gradient(circle at 85% 85%, rgba(37, 211, 102, 0.07), transparent 35%),
-                radial-gradient(circle at 50% 40%, rgba(245, 158, 11, 0.04), transparent 45%);
-        }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--white);
+      color: var(--slate-900);
+      line-height: 1.6;
+    }
 
-        h1, h2, h3, h4, .brand { font-family: 'Space Grotesk', sans-serif; }
+    /* TOP MOVEMENT BAR */
+    .movement-bar {
+      background: var(--blue-deep);
+      color: var(--white);
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 9px 16px;
+      letter-spacing: 0.03em;
+    }
+    .movement-bar span {
+      background: var(--white);
+      color: var(--blue-deep);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-right: 8px;
+      font-weight: 800;
+      font-size: 0.75rem;
+    }
 
-        .btn-gold {
-            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
-            color: #02241c;
-            font-weight: 700;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .btn-gold:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px -5px rgba(251, 191, 36, 0.35);
-        }
+    /* NAVBAR */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--blue-border);
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--blue-primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand small {
+      font-size: 0.75rem;
+      background: var(--blue-soft);
+      color: var(--blue-primary);
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--blue-border);
+    }
+    nav { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+    nav a {
+      text-decoration: none;
+      color: var(--slate-900);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--blue-bright); }
+    .btn-nav {
+      background: var(--blue-primary);
+      color: var(--white) !important;
+      padding: 9px 16px;
+      border-radius: 8px;
+    }
 
-        .btn-wa {
-            background: linear-gradient(135deg, #25D366, #128C7E);
-            color: #fff;
-            font-weight: 700;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .btn-wa:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px -5px rgba(37, 211, 102, 0.35);
-        }
+    /* HERO */
+    .hero {
+      background: linear-gradient(180deg, var(--blue-soft) 0%, var(--white) 100%);
+      border-bottom: 2px solid var(--blue-border);
+      padding: 64px 20px 56px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-block;
+      background: var(--white);
+      color: var(--blue-primary);
+      border: 1.5px solid var(--blue-primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      color: var(--blue-deep);
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--slate-600);
+      margin-bottom: 28px;
+      max-width: 620px;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.98rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-blue {
+      background: var(--blue-primary);
+      color: var(--white);
+      box-shadow: 0 6px 18px rgba(11, 79, 159, 0.22);
+    }
+    .btn-outline {
+      background: var(--white);
+      color: var(--blue-primary);
+      border: 2px solid var(--blue-primary);
+    }
+    .hero-card {
+      background: var(--white);
+      border: 2px solid var(--blue-primary);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 12px 30px rgba(11, 79, 159, 0.1);
+    }
+    .hero-card h3 {
+      color: var(--blue-primary);
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    .hero-card ul { list-style: none; display: grid; gap: 10px; margin: 16px 0; }
+    .hero-card li {
+      padding-left: 22px;
+      position: relative;
+      font-size: 0.95rem;
+      color: var(--slate-900);
+    }
+    .hero-card li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--blue-bright);
+      font-weight: 900;
+    }
 
-        .glass-card {
-            background: rgba(4, 51, 40, 0.65);
-            border: 1px solid rgba(251, 191, 36, 0.14);
-            backdrop-filter: blur(16px);
-            transition: all 0.3s ease;
-        }
-        .glass-card:hover {
-            border-color: rgba(251, 191, 36, 0.4);
-            transform: translateY(-3px);
-        }
+    /* LINDA MWANANCHI BANNER SECTION */
+    .movement-section {
+      background: var(--blue-primary);
+      color: var(--white);
+      padding: 56px 20px;
+    }
+    .movement-box {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .movement-section h2 {
+      font-size: 2rem;
+      margin-bottom: 12px;
+      color: var(--white);
+    }
+    .movement-section p {
+      color: #dbeafe;
+      font-size: 1.05rem;
+      margin-bottom: 18px;
+    }
+    .movement-quote {
+      background: var(--white);
+      color: var(--blue-deep);
+      padding: 22px;
+      border-radius: 14px;
+      border-left: 6px solid #60a5fa;
+      font-weight: 600;
+    }
 
-        .glass-card-linda {
-            background: rgba(20, 42, 34, 0.72);
-            border: 1px solid rgba(251, 191, 36, 0.28);
-            backdrop-filter: blur(16px);
-            transition: all 0.3s ease;
-        }
-        .glass-card-linda:hover {
-            border-color: rgba(251, 191, 36, 0.55);
-            transform: translateY(-3px);
-        }
+    /* HARDWARE CATALOG WITH PHOTO SLOTS */
+    section.pad { padding: 68px 20px; }
+    .sec-head { max-width: 720px; margin-bottom: 36px; }
+    .sec-head h2 {
+      font-size: 2rem;
+      color: var(--blue-deep);
+      margin-bottom: 10px;
+    }
+    .sec-head p { color: var(--slate-600); font-size: 1.05rem; }
 
-        .badge-gold {
-            background: rgba(251, 191, 36, 0.12);
-            color: #fbbf24;
-            border: 1px solid rgba(251, 191, 36, 0.3);
-        }
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .product-card {
+      background: var(--white);
+      border: 1.5px solid var(--blue-border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .product-card:hover {
+      border-color: var(--blue-primary);
+      box-shadow: 0 10px 24px rgba(11, 79, 159, 0.1);
+    }
+    .photo-slot {
+      width: 100%;
+      height: 210px;
+      background: linear-gradient(135deg, #e8f1fc 0%, #f8fbff 100%);
+      border-bottom: 1px solid var(--blue-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .photo-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .photo-placeholder {
+      text-align: center;
+      padding: 16px;
+      color: var(--blue-primary);
+    }
+    .photo-placeholder strong { display: block; font-size: 0.95rem; margin-bottom: 4px; }
+    .photo-placeholder span { font-size: 0.78rem; color: var(--slate-600); }
+    .badge-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--blue-primary);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .product-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .product-body h3 {
+      color: var(--blue-deep);
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+    .product-body p {
+      color: var(--slate-600);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+    .order-link {
+      display: inline-block;
+      text-align: center;
+      background: var(--blue-soft);
+      color: var(--blue-primary);
+      border: 1.5px solid var(--blue-primary);
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .order-link:hover {
+      background: var(--blue-primary);
+      color: var(--white);
+    }
 
-        .badge-wa {
-            background: rgba(37, 211, 102, 0.12);
-            color: #25D366;
-            border: 1px solid rgba(37, 211, 102, 0.3);
-        }
+    /* KIGO WHATSAPP AI SUITE */
+    .ai-section {
+      background: var(--blue-soft);
+      border-top: 2px solid var(--blue-border);
+      border-bottom: 2px solid var(--blue-border);
+    }
+    .ai-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .ai-card {
+      background: var(--white);
+      border: 1px solid var(--blue-border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .ai-card h3 { color: var(--blue-primary); margin-bottom: 8px; font-size: 1.1rem; }
+    .ai-card p { color: var(--slate-600); font-size: 0.93rem; }
 
-        .badge-alert {
-            background: rgba(239, 68, 68, 0.15);
-            color: #f87171;
-            border: 1px solid rgba(239, 68, 68, 0.35);
-        }
+    /* FOOTER */
+    footer {
+      background: var(--blue-deep);
+      color: var(--white);
+      padding: 44px 20px;
+    }
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    footer a { color: #93c5fd; text-decoration: none; }
 
-        .gradient-text-gold {
-            background: linear-gradient(135deg, #fef08a, #fbbf24, #d97706);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .gradient-text-emerald {
-            background: linear-gradient(135deg, #a7f3d0, #34d399, #10b981);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-    </style>
+    @media (max-width: 820px) {
+      .hero-grid, .movement-box { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
-<body class="antialiased">
+<body>
 
-    <!-- Sticky Navigation -->
-    <nav class="fixed w-full z-50 bg-[#02241c]/90 backdrop-blur-xl border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="brand text-2xl font-bold tracking-tight flex items-center gap-2">
-                <span class="w-2.5 h-7 bg-yellow-400 rounded-full inline-block"></span>
-                <span>KIGO<span class="text-yellow-400">.OS</span></span>
-            </a>
-            
-            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-300">
-                <a href="#kigo-linda" class="text-yellow-400 hover:text-yellow-300 transition flex items-center gap-1.5 font-semibold">
-                    <span class="w-2 h-2 rounded-full bg-yellow-400 animate-ping"></span>
-                    Kigo Linda Security 🛡️
-                </a>
-                <a href="#hardware-store" class="hover:text-yellow-400 transition">Off-Grid Gear 🔦</a>
-                <a href="#modules" class="hover:text-yellow-400 transition">Commerce & Agro 🌾</a>
-                <a href="#triggers" class="hover:text-yellow-400 transition">Live Commands ⚡</a>
-            </div>
+  <div class="movement-bar">
+    <span>LINDA MWANANCHI</span> Protecting the Hustler’s Sweat • Off-Grid Security &amp; WhatsApp AI in Maua, Meru &amp; Nairobi
+  </div>
 
-            <div class="flex items-center gap-3">
-                <a href="tel:+254724249857" class="hidden sm:flex text-xs font-semibold text-gray-300 hover:text-yellow-400 px-3 py-2 transition items-center gap-1.5">
-                    <span>📞 0724 249 857</span>
-                </a>
-                <a href="https://wa.me/254738071393?text=talk%20to%20linda" target="_blank" class="btn-wa px-5 py-2.5 rounded-full text-sm flex items-center gap-2 shadow-lg">
-                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-                    <span>Chat on WhatsApp</span>
-                </a>
-            </div>
+  <header>
+    <div class="nav-inner">
+      <a href="#" class="brand">WangwanaTech <small>KIGO OS</small></a>
+      <nav>
+        <a href="#linda-mwananchi">Linda Mwananchi</a>
+        <a href="#security-gear">Security Gear</a>
+        <a href="#kigo-bots">Kigo AI Suite</a>
+        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20to%20protect%20my%20property" target="_blank" rel="noopener" class="btn-nav">Chat on WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill">Linda Mwananchi Movement • Ground-Up Tech</div>
+        <h1>Smart Off-Grid Security &amp; WhatsApp AI Built for the Everyday Kenyan.</h1>
+        <p>
+          From roadside dukas and poultry coops in Kiluli &amp; Maua to homes and businesses in Nairobi—Kigo Linda pairs standalone solar alarms, Tapo &amp; 4G CCTV, and 24/7 WhatsApp automation so your hustle stays locked down even when KPLC goes dark.
+        </p>
+        <div class="cta-row">
+          <a href="https://wa.me/254738071393?text=kigo%20linda%20help%20me%20choose%20a%20security%20kit" target="_blank" rel="noopener" class="btn btn-blue">
+            Ask Kigo Linda on WhatsApp
+          </a>
+          <a href="tel:+254724249857" class="btn btn-outline">
+            Dispatch Desk: +254 724 249857
+          </a>
         </div>
-    </nav>
+      </div>
 
-    <!-- Hero Section -->
-    <section class="pt-36 pb-20 px-6 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
-            
-            <div class="lg:col-span-7">
-                <div class="flex flex-wrap items-center gap-2 mb-6">
-                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider">
-                        <span class="w-2 h-2 rounded-full bg-yellow-400 animate-pulse"></span>
-                        WangwanaTech • Maua & Nairobi
-                    </span>
-                    <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full badge-wa text-xs font-semibold uppercase tracking-wider">
-                        Zero-App WhatsApp Operating System
-                    </span>
-                </div>
-                
-                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold leading-[1.08] mb-6">
-                    Protect Your Homestead. <br>
-                    <span class="gradient-text-gold">Automate Your Hustle</span> <br>
-                    <span class="gradient-text-emerald">Right on WhatsApp.</span>
-                </h1>
-                
-                <p class="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl font-light leading-relaxed">
-                    Built for real Kenyan ground conditions—from rural homesteads and poultry coops to roadside shops and farm gates. <strong class="text-white font-semibold">Kigo Linda</strong> locks down your perimeter with off-grid solar security, while Kigo's business engine runs 24/7 sales, M-Pesa order tracking, and Boda dispatch.
-                </p>
+      <div class="hero-card">
+        <h3>Why Homesteads &amp; Shops Choose Kigo Linda</h3>
+        <ul>
+          <li>Works during KPLC blackouts &amp; rural off-grid compounds</li>
+          <li>Both Live Phone-View CCTV (Tapo / 4G Solar) &amp; Budget Deterrents</li>
+          <li>110dB Alarm Padlocks &amp; Magnetic Entry Sensors</li>
+          <li>Instant WhatsApp Advisor &amp; Parcel Dispatch across Kenya</li>
+        </ul>
+        <a href="#security-gear" class="order-link" style="width:100%;">Browse Security Hardware ↓</a>
+      </div>
+    </div>
+  </section>
 
-                <div class="flex flex-wrap gap-4 mb-10">
-                    <a href="https://wa.me/254738071393?text=talk%20to%20linda" target="_blank" class="btn-gold px-8 py-4 rounded-xl text-base flex items-center gap-3 shadow-xl">
-                        <span>Activate Kigo Linda 🛡️</span>
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </a>
-                    <a href="#hardware-store" class="border border-emerald-400/30 hover:border-emerald-400 bg-emerald-500/10 px-8 py-4 rounded-xl text-base hover:bg-emerald-500/20 transition flex items-center gap-2 text-emerald-200">
-                        <span>Browse Solar & Alarm Gear 🔦</span>
-                    </a>
-                </div>
+  <!-- LINDA MWANANCHI MOVEMENT SECTION -->
+  <section id="linda-mwananchi" class="movement-section">
+    <div class="container movement-box">
+      <div>
+        <div class="pill" style="border-color:#ffffff;">Grassroots Civic &amp; Economic Resilience</div>
+        <h2>Standing With the Linda Mwananchi Movement</h2>
+        <p>
+          Real empowerment starts at the grassroots—defending the ordinary <em>mwananchi’s</em> shop, livestock, farm store, and family from petty theft and systemic neglect. Inspired by the <strong>Linda Mwananchi</strong> spirit championed by Sen. Edwin Sifuna, Kigo Linda is doing our part on the ground by making practical security and AI tools affordable for every Kenyan household.
+        </p>
+        <a href="https://wa.me/254738071393?text=kigo%20linda%20Linda%20Mwananchi%20security%20bundle" target="_blank" rel="noopener" class="btn" style="background:#ffffff; color:#0b4f9f;">
+          Get a Linda Mwananchi Security Bundle
+        </a>
+      </div>
+      <div class="movement-quote">
+        “Linda Mwananchi begins at your own gate, your duka door, and your kuku coop. Don’t leave your hard-earned stock to luck—lock it down with solar light, 110dB sirens, and live CCTV.”
+        <div style="margin-top:12px; font-size:0.88rem; color:#0b4f9f;">— Kigo Linda • WangwanaTech (Kiluli, Maua &amp; Nairobi)</div>
+      </div>
+    </div>
+  </section>
 
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs text-gray-400">
-                    <div class="p-3 rounded-lg bg-white/5 border border-white/5">
-                        <span class="block font-bold text-yellow-400 mb-0.5">🛡️ Kigo Linda</span>
-                        <span>110dB & Solar Security</span>
-                    </div>
-                    <div class="p-3 rounded-lg bg-white/5 border border-white/5">
-                        <span class="block font-bold text-emerald-400 mb-0.5">💼 MSME Cashier</span>
-                        <span>24/7 Sales & M-Pesa</span>
-                    </div>
-                    <div class="p-3 rounded-lg bg-white/5 border border-white/5">
-                        <span class="block font-bold text-green-400 mb-0.5">🌾 Agro-Soko</span>
-                        <span>Direct Farm Trade</span>
-                    </div>
-                    <div class="p-3 rounded-lg bg-white/5 border border-white/5">
-                        <span class="block font-bold text-amber-300 mb-0.5">🏍️ Boda Dispatch</span>
-                        <span>Instant Rider Routing</span>
-                    </div>
-                </div>
+  <!-- SECURITY HARDWARE CATALOG (READY FOR PRODUCT PHOTOS) -->
+  <section id="security-gear" class="pad">
+    <div class="container">
+      <div class="sec-head">
+        <div class="pill">Off-Grid &amp; Live CCTV Catalog</div>
+        <h2>Security Hardware We Supply &amp; Dispatch</h2>
+        <p>Available at our Kiluli / Maua retail shop and dispatched via parcel/boda to Meru, Nairobi, and countrywide. Tap any item to order via Kigo Linda on WhatsApp.</p>
+      </div>
+
+      <div class="catalog-grid">
+        <!-- ITEM 1: TAPO CCTV -->
+        <div class="product-card">
+          <div class="photo-slot">
+            <span class="badge-tag">LIVE PHONE VIEW</span>
+            <img src="images/tapo-cctv.jpg" alt="TP-Link Tapo Smart Wi-Fi / Solar CCTV"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="photo-placeholder" style="display:none;">
+              <strong>TP-Link Tapo Smart CCTV</strong>
+              <span>Upload photo to: images/tapo-cctv.jpg</span>
             </div>
-
-            <!-- Live Multi-Module Activity Feed -->
-            <div class="lg:col-span-5 relative">
-                <div class="glass-card-linda rounded-3xl p-6 shadow-2xl relative z-10 border border-yellow-400/30">
-                    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-4">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-yellow-400 to-emerald-500 flex items-center justify-center font-bold text-black text-sm">K</div>
-                            <div>
-                                <h4 class="font-bold text-sm text-white">Kigo Live Ground Matrix</h4>
-                                <span class="text-[11px] text-emerald-300 flex items-center gap-1.5">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
-                                    WhatsApp ──► AI Concierge ──► Instant Action
-                                </span>
-                            </div>
-                        </div>
-                        <span class="badge-wa text-[10px] px-2.5 py-1 rounded-full font-bold uppercase">ONLINE</span>
-                    </div>
-
-                    <div class="space-y-3 text-xs">
-                        <div class="bg-yellow-950/40 border border-yellow-500/30 p-3 rounded-2xl">
-                            <div class="flex justify-between items-center text-[10px] text-yellow-300 mb-1 font-mono">
-                                <span>KIGO LINDA • SECURITY KIT</span>
-                                <span>OFF-GRID READY</span>
-                            </div>
-                            <p class="text-gray-200"><strong>Kiluli Homestead:</strong> 2x Kinbar 110dB Alarm Padlocks + 77-LED Solar CCTV Light dispatched for poultry coop & gate protection.</p>
-                        </div>
-
-                        <div class="bg-emerald-950/40 border border-emerald-500/30 p-3 rounded-2xl">
-                            <div class="flex justify-between items-center text-[10px] text-emerald-300 mb-1 font-mono">
-                                <span>KIGO RADA • CONTENT STUDIO</span>
-                                <span>VIRAL SCRIPT READY</span>
-                            </div>
-                            <p class="text-gray-200"><strong>TikTok / Status Hook:</strong> Generated 15-sec Sheng & Swahili alert exposing night chicken thieves and KPLC blackout risks.</p>
-                        </div>
-
-                        <div class="bg-white/5 border border-white/10 p-3 rounded-2xl">
-                            <div class="flex justify-between items-center text-[10px] text-green-300 mb-1 font-mono">
-                                <span>AGRO-SOKO & MSME DESK</span>
-                                <span>TICKET #KGO-2026</span>
-                            </div>
-                            <p class="text-gray-200"><strong>Maua Trade Hub:</strong> 2,500kg Macadamia lot matched with verified buyer; Boda rider assigned for local parcel drop.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="absolute -top-6 -right-6 w-full h-full bg-yellow-400/10 rounded-3xl -z-0 blur-2xl"></div>
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>TP-Link Tapo Wi-Fi / Solar CCTV</h3>
+              <p>Crystal-clear night vision, two-way audio, SD-card recording, and instant motion alerts directly on your smartphone.</p>
             </div>
-
+            <a class="order-link" href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20to%20order%20TP-Link%20Tapo%20CCTV" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
         </div>
-    </section>
 
-    <!-- FLAGSHIP SECTION: KIGO LINDA SECURITY & CONTENT ENGINE -->
-    <section id="kigo-linda" class="py-24 px-6 bg-[#031d16] border-y border-yellow-500/20 relative">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="badge-gold px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">Compound Protection & Street Intelligence</span>
-                <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">
-                    Meet <span class="gradient-text-gold">Kigo Linda</span> — Your Digital Askari
-                </h2>
-                <p class="text-gray-300 text-base sm:text-lg">
-                    Hard economic times demand smart security that doesn't depend on KPLC tokens, home Wi-Fi, or expensive monthly guard salaries. Kigo Linda equips your compound and creates street-smart awareness content.
-                </p>
+        <!-- ITEM 2: 4G SOLAR CCTV -->
+        <div class="product-card">
+          <div class="photo-slot">
+            <span class="badge-tag">100% OFF-GRID SIM</span>
+            <img src="images/4g-solar-cctv.jpg" alt="4G Solar Sim-Card CCTV Camera"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="photo-placeholder" style="display:none;">
+              <strong>4G Solar Sim-Card CCTV</strong>
+              <span>Upload photo to: images/4g-solar-cctv.jpg</span>
             </div>
-
-            <div class="grid md:grid-cols-3 gap-6 mb-16">
-                <!-- Pillar 1 -->
-                <div class="glass-card-linda p-7 rounded-3xl flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-2xl bg-yellow-500/20 border border-yellow-400/30 flex items-center justify-center text-2xl mb-5">🛡️</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Smart Compound Audit</h3>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                            Tell Kigo Linda what you want to guard—a poultry house, roadside duka, perimeter gate, or farm store—and get an instant, budget-friendly setup using plug-and-play solar and alarm gear.
-                        </p>
-                    </div>
-                    <code class="block bg-black/40 p-2.5 rounded-lg text-xs text-yellow-300 font-mono">kigo linda protect my chicken coop</code>
-                </div>
-
-                <!-- Pillar 2 -->
-                <div class="glass-card-linda p-7 rounded-3xl flex flex-col justify-between border-red-500/30">
-                    <div>
-                        <div class="w-12 h-12 rounded-2xl bg-red-500/20 border border-red-400/30 flex items-center justify-center text-2xl mb-5">🎙️</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Thief Roast & Viral Scripts</h3>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                            Turn everyday rural and urban security realities into punchy TikTok scripts, WhatsApp Status hooks, and community alerts that expose petty thieves and educate neighbors on self-defense.
-                        </p>
-                    </div>
-                    <code class="block bg-black/40 p-2.5 rounded-lg text-xs text-red-300 font-mono">kigo linda tiktok [topic]</code>
-                </div>
-
-                <!-- Pillar 3 -->
-                <div class="glass-card-linda p-7 rounded-3xl flex flex-col justify-between border-emerald-500/30">
-                    <div>
-                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-400/30 flex items-center justify-center text-2xl mb-5">📦</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Direct Hardware Dispatch</h3>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                            Order standalone alarm padlocks, motion-sensor solar wall lights, and magnetic door alarms directly on WhatsApp with fast parcel delivery from Maua and Nairobi.
-                        </p>
-                    </div>
-                    <code class="block bg-black/40 p-2.5 rounded-lg text-xs text-emerald-300 font-mono">kigo linda catalog</code>
-                </div>
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>4G Solar Sim-Card CCTV Camera</h3>
+              <p>Runs on a Safaricom/Airtel SIM card and built-in solar panel. Watch your shamba, gate, or rural shop live with zero Wi-Fi and zero KPLC.</p>
             </div>
-
-            <!-- Hardware Catalog Grid -->
-            <div id="hardware-store" class="pt-6">
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-8 gap-4">
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Plug & Play • Zero Wiring • Zero KPLC Needed</span>
-                        <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Kigo Linda Off-Grid Security Gear</h3>
-                    </div>
-                    <a href="https://wa.me/254738071393?text=kigo%20linda%20catalog" target="_blank" class="text-sm font-bold text-yellow-400 hover:text-yellow-300 underline">
-                        Request Full Price List on WhatsApp →
-                    </a>
-                </div>
-
-                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <!-- Item 1 -->
-                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
-                        <div>
-                            <div class="flex justify-between items-center mb-3">
-                                <span class="text-2xl">🔒</span>
-                                <span class="badge-alert text-[10px] font-bold px-2 py-0.5 rounded uppercase">110dB Siren</span>
-                            </div>
-                            <h4 class="font-bold text-lg text-white mb-1">Kinbar 110dB Alarm Padlock</h4>
-                            <p class="text-xs text-gray-400 leading-relaxed mb-4">
-                                Heavy-duty hardened steel padlock. Triggers an ear-splitting 110dB siren the instant anyone tampers with, shakes, or tries to cut the shackle. Ideal for gates, shops, and poultry coops.
-                            </p>
-                        </div>
-                        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20the%20Kinbar%20110dB%20Alarm%20Padlock" target="_blank" class="block text-center bg-white/10 hover:bg-yellow-400 hover:text-black text-white py-2.5 rounded-xl text-xs font-bold transition">
-                            Order via Kigo Linda
-                        </a>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
-                        <div>
-                            <div class="flex justify-between items-center mb-3">
-                                <span class="text-2xl">📹</span>
-                                <span class="badge-gold text-[10px] font-bold px-2 py-0.5 rounded uppercase">Solar + Motion</span>
-                            </div>
-                            <h4 class="font-bold text-lg text-white mb-1">77-LED Solar CCTV Light</h4>
-                            <p class="text-xs text-gray-400 leading-relaxed mb-4">
-                                Looks like a real surveillance camera with a blinking red deterrent LED. Charges all day via solar panel and blasts bright floodlight the second movement enters your yard.
-                            </p>
-                        </div>
-                        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20the%2077-LED%20Solar%20CCTV%20Light" target="_blank" class="block text-center bg-white/10 hover:bg-yellow-400 hover:text-black text-white py-2.5 rounded-xl text-xs font-bold transition">
-                            Order via Kigo Linda
-                        </a>
-                    </div>
-
-                    <!-- Item 3 -->
-                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
-                        <div>
-                            <div class="flex justify-between items-center mb-3">
-                                <span class="text-2xl">🚪</span>
-                                <span class="badge-wa text-[10px] font-bold px-2 py-0.5 rounded uppercase">Instant Entry Alert</span>
-                            </div>
-                            <h4 class="font-bold text-lg text-white mb-1">Magnetic Door & Window Alarms</h4>
-                            <p class="text-xs text-gray-400 leading-relaxed mb-4">
-                                Peel-and-stick wireless sensors for doors, mabati windows, and store shutters. Sounds a loud alarm immediately if a door or window is forced open at night.
-                            </p>
-                        </div>
-                        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20Magnetic%20Door%20and%20Window%20Alarms" target="_blank" class="block text-center bg-white/10 hover:bg-yellow-400 hover:text-black text-white py-2.5 rounded-xl text-xs font-bold transition">
-                            Order via Kigo Linda
-                        </a>
-                    </div>
-
-                    <!-- Item 4 -->
-                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
-                        <div>
-                            <div class="flex justify-between items-center mb-3">
-                                <span class="text-2xl">🔦</span>
-                                <span class="badge-gold text-[10px] font-bold px-2 py-0.5 rounded uppercase">Blackout Ready</span>
-                            </div>
-                            <h4 class="font-bold text-lg text-white mb-1">Solar Motion Lights & 75W Torches</h4>
-                            <p class="text-xs text-gray-400 leading-relaxed mb-4">
-                                High-lumen PIR motion-sensor wall lamps, solar alarm lights, and heavy-duty 75W rechargeable LED torches built for compound patrols and KPLC blackouts.
-                            </p>
-                        </div>
-                        <a href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20Solar%20Motion%20Lights%20and%2075W%20Torches" target="_blank" class="block text-center bg-white/10 hover:bg-yellow-400 hover:text-black text-white py-2.5 rounded-xl text-xs font-bold transition">
-                            Order via Kigo Linda
-                        </a>
-                    </div>
-                </div>
-            </div>
+            <a class="order-link" href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20to%20order%204G%20Solar%20CCTV" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
         </div>
-    </section>
 
-    <!-- Core Business Capabilities Grid -->
-    <section id="modules" class="py-24 px-6">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="badge-gold px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">The Kigo Engine</span>
-                <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">Built for Everyday Kenyan Hustles</h2>
-                <p class="text-gray-400 text-base sm:text-lg">
-                    One WhatsApp brain powering retail shops, local delivery riders, agricultural trade, and grassroots intelligence.
-                </p>
+        <!-- ITEM 3: 77-LED SOLAR DUMMY CCTV -->
+        <div class="product-card">
+          <div class="photo-slot">
+            <span class="badge-tag">BEST SELLER</span>
+            <img src="images/dummy-cctv.jpg" alt="77-LED Solar Dummy CCTV Light"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="photo-placeholder" style="display:none;">
+              <strong>77-LED Solar Dummy CCTV Light</strong>
+              <span>Upload photo to: images/dummy-cctv.jpg</span>
             </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- Pillar 1: Retail & MSME -->
-                <div id="retail-msme" class="glass-card p-8 rounded-3xl flex flex-col justify-between">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-3xl mb-6">💼</div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">24/7 Retail Sales Concierge</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                            Turns your WhatsApp into an automated shop attendant. Shares product photos, negotiates within your set bottom prices, and locks customer orders while you focus on restocking.
-                        </p>
-                    </div>
-                    <div class="border-t border-white/10 pt-4 text-xs text-emerald-400 font-semibold flex items-center justify-between">
-                        <span>Smart Price Guardrails</span>
-                        <span>Instant Photo Catalog</span>
-                    </div>
-                </div>
-
-                <!-- Pillar 2: Boda Dispatch -->
-                <div id="dispatch-system" class="glass-card p-8 rounded-3xl flex flex-col justify-between border-yellow-400/30">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center text-3xl mb-6">🏍️</div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">Boda & Parcel Dispatch</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                            Eliminates endless phone calls between shops, buyers, and riders. Once an order is confirmed, Kigo routes drop-off details straight to trusted riders or parcel offices.
-                        </p>
-                    </div>
-                    <div class="border-t border-white/10 pt-4 text-xs text-yellow-400 font-semibold flex items-center justify-between">
-                        <span>Instant Rider Alerts</span>
-                        <span>Zero Delivery Friction</span>
-                    </div>
-                </div>
-
-                <!-- Pillar 3: Agro-Soko -->
-                <div id="agro-soko" class="glass-card p-8 rounded-3xl flex flex-col justify-between">
-                    <div>
-                        <div class="w-14 h-14 rounded-2xl bg-green-500/10 border border-green-500/20 flex items-center justify-center text-3xl mb-6">🌾</div>
-                        <h3 class="text-2xl font-bold mb-3 text-white">Agro-Soko Trade Desk</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                            Farmers list harvests directly on WhatsApp—Macadamia, Hass Avocado, Miraa, or Potatoes. Kigo generates digital trade tickets and syncs lot volumes to buyer ledgers.
-                        </p>
-                    </div>
-                    <div class="border-t border-white/10 pt-4 text-xs text-green-400 font-semibold flex items-center justify-between">
-                        <span>Direct Farm Gate Prices</span>
-                        <span>Live Sheet Sync</span>
-                    </div>
-                </div>
-
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>77-LED Solar Dummy CCTV Light</h3>
+              <p>Realistic surveillance camera housing with blinking red deterrent LED and ultra-bright motion floodlight. Charges all day by solar.</p>
             </div>
+            <a class="order-link" href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20to%20order%2077-LED%20Solar%20Dummy%20CCTV" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
         </div>
-    </section>
 
-    <!-- Live Triggers Playground -->
-    <section id="triggers" class="py-24 px-6 bg-black/30 border-y border-white/5">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center max-w-2xl mx-auto mb-16">
-                <span class="badge-gold px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 inline-block">Try It Live</span>
-                <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">WhatsApp Command Playground</h2>
-                <p class="text-gray-400 text-sm sm:text-base">
-                    Message <a href="https://wa.me/254738071393" target="_blank" class="text-yellow-400 font-bold underline">+254 738 071393</a> with any of these commands to test Kigo live:
-                </p>
+        <!-- ITEM 4: KINBAR 110DB ALARM PADLOCK -->
+        <div class="product-card">
+          <div class="photo-slot">
+            <span class="badge-tag">110dB SIREN</span>
+            <img src="images/kinbar-padlock.jpg" alt="Kinbar 110dB Alarm Padlock"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="photo-placeholder" style="display:none;">
+              <strong>Kinbar 110dB Alarm Padlock</strong>
+              <span>Upload photo to: images/kinbar-padlock.jpg</span>
             </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <!-- Trigger 1: Kigo Linda Security Advice -->
-                <div class="glass-card-linda p-6 rounded-2xl">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-yellow-400 uppercase tracking-wider">Kigo Linda Security</span>
-                        <span class="text-xs bg-yellow-500/20 px-2 py-0.5 rounded text-yellow-300">Compound Advisor</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-yellow-200 font-mono mb-3 select-all">
-                        kigo linda How do I secure my chicken coop and gate without KPLC power?
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Recommends the exact off-grid combination of 110dB alarm padlocks, motion solar lights, and magnetic sensors.
-                    </p>
-                </div>
-
-                <!-- Trigger 2: Kigo Linda Content & Roast -->
-                <div class="glass-card p-6 rounded-2xl border-red-500/30">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-red-400 uppercase tracking-wider">Kigo Linda Content</span>
-                        <span class="text-xs bg-red-500/20 px-2 py-0.5 rounded text-red-300">TikTok & Status Roast</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-red-200 font-mono mb-3 select-all">
-                        kigo linda tiktok Write a funny Sheng script roasting chicken thieves when a 110dB padlock goes off
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Generates a viral 15-second TikTok voiceover script and WhatsApp Status caption ready to post.
-                    </p>
-                </div>
-
-                <!-- Trigger 3: Kigo Rada Daily News -->
-                <div class="glass-card p-6 rounded-2xl border-emerald-500/30">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Kigo Rada</span>
-                        <span class="text-xs bg-emerald-500/20 px-2 py-0.5 rounded text-emerald-300">Live Kenya Pulse</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-emerald-200 font-mono mb-3 select-all">
-                        kigo rada
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Pulls live Kenyan headlines and synthesizes street, economic, and social trends in seconds.
-                    </p>
-                </div>
-
-                <!-- Trigger 4: Agro-Soko -->
-                <div class="glass-card p-6 rounded-2xl">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-green-400 uppercase tracking-wider">Agro-Soko</span>
-                        <span class="text-xs bg-green-500/20 px-2 py-0.5 rounded text-green-300">Digital Trade Ticket</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-green-200 font-mono mb-3 select-all">
-                        kigo soko I have 2,500kg Macadamia nuts in Muthara at 95 bob
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Creates a verified produce listing ticket and syncs directly to commodity buyer sheets.
-                    </p>
-                </div>
-
-                <!-- Trigger 5: Fikra Analyst -->
-                <div class="glass-card p-6 rounded-2xl">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">Fikra (Mwangalizi)</span>
-                        <span class="text-xs bg-amber-500/20 px-2 py-0.5 rounded text-amber-200">Systemic Analysis</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-amber-200 font-mono mb-3 select-all">
-                        kigo fikra Why are rural youth turning to digital hustles and solar off-grid living?
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Strips away surface PR to deliver sharp structural and economic analysis.
-                    </p>
-                </div>
-
-                <!-- Trigger 6: Civic Report -->
-                <div class="glass-card p-6 rounded-2xl">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="text-xs font-bold text-orange-400 uppercase tracking-wider">Community Ledger</span>
-                        <span class="text-xs bg-orange-500/20 px-2 py-0.5 rounded text-orange-300">Grassroots CRM</span>
-                    </div>
-                    <code class="block bg-black/50 p-3 rounded-xl text-xs text-orange-200 font-mono mb-3 select-all">
-                        kigo report Streetlights along Kiluli road are out and insecurity is rising
-                    </code>
-                    <p class="text-gray-400 text-xs leading-relaxed">
-                        Logs ward-level infrastructure and security reports into a structured community ledger.
-                    </p>
-                </div>
-
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Kinbar 110dB Alarm Padlock</h3>
+              <p>Heavy-duty hardened steel padlock that unleashes a piercing 110dB siren the second a thief touches, shakes, or hits your gate or coop door.</p>
             </div>
+            <a class="order-link" href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20to%20order%20Kinbar%20110dB%20Alarm%20Padlock" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
         </div>
-    </section>
 
-    <!-- Solutions & Packages -->
-    <section class="py-24 px-6 border-t border-white/5">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center max-w-2xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold mb-4">Deploy Kigo for Your Compound or Business</h2>
-                <p class="text-gray-400 text-sm sm:text-base">Practical, zero-fluff setups built for Kenyan homes, shops, and cooperatives.</p>
+        <!-- ITEM 5: MAGNETIC ENTRY ALARMS -->
+        <div class="product-card">
+          <div class="photo-slot">
+            <span class="badge-tag">DOOR &amp; WINDOW</span>
+            <img src="images/magnetic-alarm.jpg" alt="Magnetic Door and Window Entry Alarm"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="photo-placeholder" style="display:none;">
+              <strong>Magnetic Door &amp; Window Alarm</strong>
+              <span>Upload photo to: images/magnetic-alarm.jpg</span>
             </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                
-                <!-- Card 1: Kigo Linda Security -->
-                <div class="glass-card-linda p-8 rounded-3xl border-yellow-400/50 flex flex-col justify-between relative shadow-xl">
-                    <div class="absolute -top-3 right-6 bg-yellow-400 text-black text-[10px] font-black px-3 py-1 rounded-full uppercase">Featured</div>
-                    <div>
-                        <span class="badge-gold text-[11px] font-bold px-2.5 py-1 rounded-full uppercase mb-4 inline-block">Homestead & Shop Security</span>
-                        <h3 class="text-2xl font-bold text-white mb-2">Kigo Linda Kits</h3>
-                        <p class="text-gray-400 text-xs mb-6">For homes, poultry coops, gates, and roadside retail shops.</p>
-                        
-                        <ul class="space-y-3 text-xs text-gray-300 mb-8">
-                            <li class="flex items-center gap-2">✅ Kinbar 110dB Tamper-Siren Padlocks</li>
-                            <li class="flex items-center gap-2">✅ 77-LED Solar Dummy CCTV Motion Lights</li>
-                            <li class="flex items-center gap-2">✅ Wireless Magnetic Door & Window Alarms</li>
-                            <li class="flex items-center gap-2">✅ WhatsApp Security Setup & Content Studio</li>
-                        </ul>
-                    </div>
-                    <a href="https://wa.me/254738071393?text=talk%20to%20linda" target="_blank" class="block text-center btn-gold py-3.5 rounded-xl font-bold text-sm">Chat with Kigo Linda</a>
-                </div>
-
-                <!-- Card 2: MSME & Dispatch -->
-                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
-                    <div>
-                        <span class="badge-wa text-[11px] font-bold px-2.5 py-1 rounded-full uppercase mb-4 inline-block">Commerce & Trade</span>
-                        <h3 class="text-2xl font-bold text-white mb-2">MSME & Boda Dispatch</h3>
-                        <p class="text-gray-400 text-xs mb-6">For retail shops, boutiques, pharmacies, and local merchants.</p>
-                        
-                        <ul class="space-y-3 text-xs text-gray-300 mb-8">
-                            <li class="flex items-center gap-2">✅ 24/7 Autonomous WhatsApp Sales Agent</li>
-                            <li class="flex items-center gap-2">✅ Dynamic Bottom-Price Negotiation Guard</li>
-                            <li class="flex items-center gap-2">✅ Automated Boda Boda Rider Dispatch</li>
-                            <li class="flex items-center gap-2">✅ Instant Product Photo & Catalog Sharing</li>
-                        </ul>
-                    </div>
-                    <a href="https://wa.me/254738071393?text=talk%20to%20demo" target="_blank" class="block text-center border border-emerald-400 text-emerald-400 hover:bg-emerald-400 hover:text-black py-3 rounded-xl font-bold text-sm transition">Deploy MSME Agent</a>
-                </div>
-
-                <!-- Card 3: Agro-Soko -->
-                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
-                    <div>
-                        <span class="badge-gold text-[11px] font-bold px-2.5 py-1 rounded-full uppercase mb-4 inline-block">Agri-Business</span>
-                        <h3 class="text-2xl font-bold text-white mb-2">Agro-Soko Hub</h3>
-                        <p class="text-gray-400 text-xs mb-6">For farmer groups, aggregators, and produce buyers.</p>
-                        
-                        <ul class="space-y-3 text-xs text-gray-300 mb-8">
-                            <li class="flex items-center gap-2">✅ Smallholder Digital Harvest Tickets</li>
-                            <li class="flex items-center gap-2">✅ Real-Time Google Sheets Ledger Sync</li>
-                            <li class="flex items-center gap-2">✅ Batch Volume Aggregation (Macadamia/Avocado)</li>
-                            <li class="flex items-center gap-2">✅ Direct Buyer-to-Farm Matching</li>
-                        </ul>
-                    </div>
-                    <a href="https://wa.me/254738071393?text=kigo%20soko" target="_blank" class="block text-center border border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black py-3 rounded-xl font-bold text-sm transition">Launch Agro-Soko</a>
-                </div>
-
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Magnetic Door &amp; Window Entry Alarms</h3>
+              <p>Peel-and-stick wireless sensors for duka shutters, timber doors, and mabati windows—screams instantly if forced open at night.</p>
             </div>
+            <a class="order-link" href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20to%20order%20Magnetic%20Entry%20Alarms" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
         </div>
-    </section>
 
-    <!-- Final Call to Action -->
-    <section class="py-24 px-6 bg-gradient-to-b from-transparent to-black/60 text-center border-t border-white/5">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl sm:text-5xl font-extrabold mb-6">
-                Lock Down Your Perimeter. <span class="gradient-text-gold">Scale Your Hustle.</span>
-            </h2>
-            <p class="text-gray-300 text-base sm:text-lg mb-8 max-w-xl mx-auto font-light">
-                Message Kigo directly on WhatsApp to order off-grid solar security kits, generate viral security content, or automate your business sales.
-            </p>
-            
-            <div class="flex flex-wrap justify-center gap-4 mb-10">
-                <a href="https://wa.me/254738071393?text=talk%20to%20linda" target="_blank" class="btn-wa px-10 py-4 rounded-full text-base sm:text-lg flex items-center gap-3 shadow-xl">
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-                    <span>Message Kigo on WhatsApp (+254 738 071393)</span>
-                </a>
+        <!-- ITEM 6: MOTION SENSOR SOLAR WALL LIGHT -->
+        <div class="product-card">
+          <div class="photo-slot">
+            <span class="badge-tag">DUSK-TO-DAWN</span>
+            <img src="images/solar-wall-light.jpg" alt="Motion-Sensor Solar Wall Light"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="photo-placeholder" style="display:none;">
+              <strong>Motion-Sensor Solar Wall Light</strong>
+              <span>Upload photo to: images/solar-wall-light.jpg</span>
             </div>
-
-            <!-- Founder Direct Contact Card -->
-            <div class="max-w-md mx-auto p-4 rounded-2xl glass-card border border-yellow-400/20 text-xs text-gray-300 mb-12 flex flex-col sm:flex-row justify-center items-center gap-4">
-                <a href="tel:+254724249857" class="hover:text-yellow-400 transition flex items-center gap-1.5">
-                    <span>📞 <strong>+254 724 249857</strong></span>
-                </a>
-                <span class="hidden sm:inline text-gray-600">|</span>
-                <a href="mailto:roykangwana@gmail.com" class="hover:text-yellow-400 transition flex items-center gap-1.5">
-                    <span>✉️ <strong>roykangwana@gmail.com</strong></span>
-                </a>
+          </div>
+          <div class="product-body">
+            <div>
+              <h3>Motion-Sensor Solar Wall Lights</h3>
+              <p>Weatherproof outdoor solar floodlights that automatically light up dark corners, alleys, and poultry houses when movement is detected.</p>
             </div>
-
-            <div class="text-xs text-gray-500 flex flex-wrap justify-center gap-6">
-                <span>🏢 WangwanaTech (KangwanaTech)</span>
-                <span>📍 Kiluli, Maua (Meru County) & Nairobi</span>
-            </div>
+            <a class="order-link" href="https://wa.me/254738071393?text=kigo%20linda%20I%20want%20to%20order%20Motion-Sensor%20Solar%20Wall%20Lights" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer class="py-12 px-6 border-t border-white/5 bg-black/40 text-center text-xs text-gray-500">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
-            <p>&copy; 2026 WangwanaTech • Kigo OS. Built in Maua & Nairobi for Kenya.</p>
-            <div class="flex flex-wrap justify-center gap-6">
-                <a href="tel:+254724249857" class="hover:text-yellow-400 transition">0724 249 857</a>
-                <a href="mailto:roykangwana@gmail.com" class="hover:text-yellow-400 transition">roykangwana@gmail.com</a>
-                <a href="#kigo-linda" class="hover:text-yellow-400 transition">Kigo Linda Security</a>
-                <a href="#hardware-store" class="hover:text-yellow-400 transition">Solar & Alarm Gear</a>
-            </div>
+  <!-- KIGO WHATSAPP AI SUITE -->
+  <section id="kigo-bots" class="pad ai-section">
+    <div class="container">
+      <div class="sec-head">
+        <div class="pill">WhatsApp-Native Automation</div>
+        <h2>The Kigo AI Ecosystem</h2>
+        <p>Zero app downloads. Zero friction. Built for Kenyan businesses, students, chamas, and suppliers directly inside WhatsApp.</p>
+      </div>
+
+      <div class="ai-grid">
+        <div class="ai-card">
+          <h3>Kigo Linda</h3>
+          <p>24/7 compound security advisor and hardware concierge supporting text and voice notes in English &amp; Swahili.</p>
         </div>
-    </footer>
+        <div class="ai-card">
+          <h3>Kigo SME &amp; Karani</h3>
+          <p>Automated WhatsApp storefront, inventory responder, and chama contribution ledger with M-Pesa integration.</p>
+        </div>
+        <div class="ai-card">
+          <h3>Kigo Tenders</h3>
+          <p>Automated tender discovery and PDF compliance auditing for Kenyan suppliers and AGPO enterprises.</p>
+        </div>
+        <div class="ai-card">
+          <h3>Kigo Scholar &amp; Ombudsman</h3>
+          <p>Instant past-paper retrieval and student grievance tracking built for university comrades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong style="font-size:1.15rem;">WangwanaTech • KangwanaTech</strong>
+        <p style="color:#bfdbfe; margin-top:6px;">Kiluli, Maua (Meru County) &amp; Nairobi CBD, Kenya</p>
+      </div>
+      <div>
+        <p>Kigo AI WhatsApp: <a href="https://wa.me/254738071393">+254 738 071393</a></p>
+        <p>Security Dispatch: <a href="tel:+254724249857">+254 724 249857</a></p>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>
